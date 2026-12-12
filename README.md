@@ -3,7 +3,7 @@
 <!-- This is cached hourly -->
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcounter.kynsonszetau.com%2Fgithubprofile&query=%24.newValue&label=Profile%20Views&style=for-the-badge&logo=github&color=90caf9" alt="Profile Views">
 
-I am a self-taught developer and a university student majoring in computer science from Hong Kong. I particularly interested in web technologies, including Javascript, WebAssembly, web frameworks etc, currently exploring the field of cybersecurity and artificial intelligence. Feel free to explore my projects!
+I am a self-taught developer and a university student majoring in computer science from Hong Kong. I am particularly interested in web technologies, including Javascript, WebAssembly, web frameworks etc, currently exploring the field of cybersecurity and artificial intelligence. Feel free to explore my projects!
 
 ### Languages
 
